@@ -19,8 +19,10 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12002b,50:6a0dad,100:ff2bc2&height=70&text=%F0%9F%8E%AC%20Demo%20Video&fontSize=28&fontColor=ffffff" alt="🎬 Demo Video" width="100%">
 
 <p align="center">
-<a href="PASTE_YOUR_VIDEO_LINK_HERE"><img src="https://img.shields.io/badge/%E2%96%B6%20Watch-Demo%20Video-FF2BC2?style=for-the-badge" alt="Watch Demo Video"></a>
+<a href="https://drive.google.com/file/d/14PTneSjN0E3-IUdFYfqyM1ULq_AnnTdJ/view?usp=sharing"><img src="https://img.shields.io/badge/%E2%96%B6%20Watch-Demo%20Video-FF2BC2?style=for-the-badge" alt="Watch Demo Video"></a>
 </p>
+
+ 
 
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:4B1D8F,100:C4107A&height=70&text=%F0%9F%8F%A0%20Home%20Page&fontSize=28&fontColor=ffffff" alt="🏠 Home Page" width="100%"></p>
