@@ -14,11 +14,23 @@
 <a id="dashboard-pages"></a>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1445,100:4B1D8F&height=70&text=%F0%9F%97%82%EF%B8%8F%205%20Dashboard%20Pages&fontSize=28&fontColor=ffffff" alt="🗂️ 5 Dashboard Pages" width="100%"></p>
 
+<img width="2520" height="2568" alt="asian_paints_5_pages" src="https://github.com/user-attachments/assets/dc279bcd-0ca7-42dc-ad28-5b67073d4373" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:12002b,50:6a0dad,100:ff2bc2&height=70&text=%F0%9F%8E%AC%20Demo%20Video&fontSize=28&fontColor=ffffff" alt="🎬 Demo Video" width="100%">
+
+<p align="center">
+<a href="PASTE_YOUR_VIDEO_LINK_HERE"><img src="https://img.shields.io/badge/%E2%96%B6%20Watch-Demo%20Video-FF2BC2?style=for-the-badge" alt="Watch Demo Video"></a>
+</p>
+
+
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:4B1D8F,100:C4107A&height=70&text=%F0%9F%8F%A0%20Home%20Page&fontSize=28&fontColor=ffffff" alt="🏠 Home Page" width="100%"></p>
 
 The starting point, with buttons to all five report pages.
 
 ![Home Page](screenshots/0_home_page.png)
+
+<img width="498" height="280" alt="asian_paints_home_page_v2" src="https://github.com/user-attachments/assets/d277fc86-e8b0-419b-9e67-a7dc68d928e5" />
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4B1D8F,100:C4107A&height=70&text=1.%20Executive%20Overview&fontSize=28&fontColor=ffffff" alt="1. Executive Overview" width="100%"></p>
 
@@ -30,6 +42,9 @@ Monthly charts show the trend and compare it with targets.
 The treemap and map split revenue by category and region.  
 The scorecard compares categories on key measures.
 
+<img width="498" height="280" alt="EXECUTIVE OVERVIEW " src="https://github.com/user-attachments/assets/15f2d45e-387a-426f-8d9f-397b5c2f9a1d" />
+
+
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:C4107A,100:F2622E&height=70&text=2.%20Regional%20Performance&fontSize=28&fontColor=ffffff" alt="2. Regional Performance" width="100%"></p>
 
 ![Regional Performance dashboard](screenshots/2_regional_performance.png)
@@ -39,6 +54,9 @@ The map and ranking table show how each region performs.
 The state table shows each state's contribution.  
 The combo chart compares revenue with targets.  
 The heatmap shows profit margin by region and state.
+
+<img width="498" height="280" alt="REGIONAL PERFORMANCE " src="https://github.com/user-attachments/assets/7dccdd14-7710-4350-86d4-23c6e425e44c" />
+
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B6FB8,100:1E9BD7&height=70&text=3.%20Product%20Analytics&fontSize=28&fontColor=ffffff" alt="3. Product Analytics" width="100%"></p>
 
@@ -50,6 +68,9 @@ The donut shows each category's share of revenue.
 Inventory turnover shows how quickly stock moves.  
 The scatter chart relates revenue to profit.
 
+<img width="498" height="280" alt="PRODUCT ALAYTICS " src="https://github.com/user-attachments/assets/deff5d4c-5daf-4052-805e-a021a85e79bf" />
+
+
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:14874A,100:3CB44B&height=70&text=4.%20Dealer%20Performance&fontSize=28&fontColor=ffffff" alt="4. Dealer Performance" width="100%"></p>
 
 ![Dealer Performance dashboard](screenshots/4_dealer_performance.png)
@@ -60,6 +81,9 @@ A table lists the top 10 dealers by revenue.
 Charts show visit trends and revenue by dealer type.  
 The map and city chart show where dealers perform.
 
+<img width="498" height="280" alt="DELAER PERFORMANCE " src="https://github.com/user-attachments/assets/bdb8e822-de92-4b9c-8081-4ce25a01ea20" />
+
+
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1445,100:4B1D8F&height=70&text=5.%20Trends%20and%20Executive%20Summary&fontSize=28&fontColor=ffffff" alt="5. Trends &amp; Executive Summary" width="100%"></p>
 
 ![Trends & Executive Summary dashboard](screenshots/5_trends_summary.png)
@@ -69,6 +93,9 @@ Line charts compare revenue and profit with the previous year.
 Cards show YTD values and yearly growth.  
 The area chart builds up revenue month by month.  
 The forecast estimates the next six months.
+
+<img width="498" height="280" alt="TRENDS AND EXECUTIVE SUMM" src="https://github.com/user-attachments/assets/91a3ae06-203a-4455-b142-01a49af70712" />
+
 
 <p align="center"><img src="screenshots/live_regions.svg" alt="Animated revenue by region: West 171.98, Central 135.86, East 135.81, North 131.92, South 126.09 crore" width="100%"></p>
 
@@ -124,9 +151,6 @@ Users can filter by date, region, category, dealer type and more.
 | 💰 Revenue | 📈 Profit | 🧮 Margin | 🛒 Orders | 🤝 Dealers | 🪣 Products |
 |---|---|---|---|---|---|
 | ₹701.66 Cr | ₹228.03 Cr | 32.50% | 300K | 5K | 500 |
-
-<a id="sample-output"></a>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1445,100:4B1D8F&height=70&text=%F0%9F%96%BC%EF%B8%8F%20Sample%20Output&fontSize=28&fontColor=ffffff" alt="🖼️ Sample Output" width="100%"></p>
 
 <p align="center"><p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:C4107A,100:F2622E&height=70&text=1%EF%B8%8F%E2%83%A3%20Executive%20Overview&fontSize=28&fontColor=ffffff" alt="1️⃣ Executive Overview" width="100%"></p>
 
